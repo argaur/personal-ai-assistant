@@ -1,0 +1,16 @@
+[Unit]
+Description=Hermes Bot
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu
+ExecStart=/home/ubuntu/.local/bin/hermes gateway
+TimeoutStopSec=210
+Restart=always
+RestartSec=10
+Environment=PATH=/home/ubuntu/.local/bin:/usr/local/bin:/usr/bin:/bin
+
+[Install]
+WantedBy=multi-user.target

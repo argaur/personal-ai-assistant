@@ -1,0 +1,48 @@
+# ── Secrets & credentials ────────────────────────────────────
+.env
+.env.*
+!.env.example
+**/credentials.json
+**/token.json
+**/google_client_secret.json
+**/auth.json
+
+# ── Personal profile / memory (keep only the *.example.* files) ──
+assistant/context/*.md
+!assistant/context/*.example.md
+!assistant/context/README.md
+hermes/memories/MEMORY.md
+
+# ── Local state & data ───────────────────────────────────────
+**/state.json
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+# vendored virtualenv dirs (never commit these)
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# ── OS / editor ──────────────────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
+
+# ── Internal project-management docs (not part of the public template) ──
+CLAUDE.md
+AGENTS.md
+GEMINI.md
+PLAN.md
+NEXT-ACTIONS.md
+docs/superpowers/
+.claude/

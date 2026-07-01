@@ -1,0 +1,10 @@
+# Normalize line endings: store LF in the repo, check out native on each OS.
+* text=auto eol=lf
+
+# Windows scripts stay CRLF
+*.bat text eol=crlf
+
+# Binary-ish assets
+*.png binary
+*.jpg binary
+*.pdf binary

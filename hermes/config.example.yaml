@@ -1,0 +1,5 @@
+# ~/.hermes/config.yaml — Hermes runtime config
+model: anthropic/claude-sonnet-4-6
+onboarding:
+  seen:
+    busy_input_prompt: true
